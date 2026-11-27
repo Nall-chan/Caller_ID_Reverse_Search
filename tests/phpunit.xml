@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/9.3/phpunit.xsd">
-    <coverage processUncoveredFiles="true">
-        <include>
-            <directory suffix=".php">../Caller_ID_Reverse_Search</directory>
-        </include>
-    </coverage>
-    <php>
-        <const name="PHPUNIT_TESTSUITE" value="true"/>
-    </php>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.5/phpunit.xsd" cacheDirectory=".phpunit.cache">
+  <php>
+    <const name="PHPUNIT_TESTSUITE" value="true"/>
+  </php>
+  <source>
+    <include>
+      <directory suffix=".php">../libs</directory>
+      <directory suffix=".php">../Rueckwaertssuche11880</directory>
+      <directory suffix=".php">../RueckwaertssucheDasOertliche</directory>
+      <directory suffix=".php">../RueckwaertssucheTelSearchCH</directory>
+    </include>
+    <exclude>
+      <directory>../libs/helper</directory>
+    </exclude>
+  </source>
 </phpunit>

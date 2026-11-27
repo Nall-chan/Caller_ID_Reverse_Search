@@ -2,31 +2,117 @@
     "elements": [
         {
             "type": "Label",
-            "caption": "Area code is used in the search for numbers which are transferred without an area code.",
-            "width": "400px"
+            "caption": "Area code is used in the search for numbers which are transferred without an area code."
         },
         {
             "type": "ValidationTextBox",
             "name": "AreaCode",
             "caption": "area code",
             "width": "300px"
+        },
+        {
+            "type": "Label",
+            "caption": "Country code is used for numbers which are transferred without a country code."
+        },
+        {
+            "type": "ValidationTextBox",
+            "name": "CountryCode",
+            "caption": "country code",
+            "width": "300px",
+            "validate": "^((\\+|00)?[1-9][0-9]{0,3})?$"
+        },
+        {
+            "type": "Label",
+            "caption": "0 = do not cache"
+        },
+        {
+            "type": "NumberSpinner",
+            "name": "CacheLifetimeHit",
+            "caption": "Cache duration for found names",
+            "suffix": " days",
+            "minimum": 0,
+            "maximum": 365,
+            "width": "300px"
+        },
+        {
+            "type": "NumberSpinner",
+            "name": "CacheLifetimeNoHit",
+            "caption": "Cache duration for numbers without entry",
+            "suffix": " hours",
+            "minimum": 0,
+            "maximum": 720,
+            "width": "300px"
+        },
+        {
+            "type": "NumberSpinner",
+            "name": "Timeout",
+            "caption": "Timeout",
+            "suffix": " seconds",
+            "minimum": 1,
+            "maximum": 30,
+            "width": "300px"
         }
     ],
     "actions": [
         {
-            "type": "ValidationTextBox",
-            "caption": "Number",
-            "name": "number"
+            "type": "RowLayout",
+            "items": [
+                {
+                    "type": "ValidationTextBox",
+                    "caption": "Number",
+                    "name": "number"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Search for number",
+                    "onClick": "var_dump(CIRS_GetName($id, $number));"
+                }
+            ]
         },
         {
-            "type": "Button",
-            "caption": "Search for number",
-            "onClick": "var_dump(CIRS_GetName($id,$number));"
-        },
-        {
-            "type": "Button",
-            "caption": "Clear cache",
-            "onClick": "CIRS_ClearCache($id);"
+            "type": "RowLayout",
+            "items": [
+                {
+                    "type": "PopupButton",
+                    "caption": "Show cache",
+                    "popup": {
+                        "caption": "Cached numbers",
+                        "width": "800px",
+                        "items": [
+                            {
+                                "type": "List",
+                                "name": "CacheList",
+                                "rowCount": 15,
+                                "add": false,
+                                "delete": false,
+                                "columns": [
+                                    {
+                                        "caption": "Number",
+                                        "name": "Number",
+                                        "width": "180px"
+                                    },
+                                    {
+                                        "caption": "Name",
+                                        "name": "Name",
+                                        "width": "auto"
+                                    },
+                                    {
+                                        "caption": "Valid until",
+                                        "name": "Expires",
+                                        "width": "140px"
+                                    }
+                                ],
+                                "values": []
+                            }
+                        ]
+                    }
+                },
+                {
+                    "type": "Button",
+                    "caption": "Clear cache",
+                    "onClick": "CIRS_ClearCache($id);"
+                }
+            ]
         },
         {
             "type": "RowLayout",

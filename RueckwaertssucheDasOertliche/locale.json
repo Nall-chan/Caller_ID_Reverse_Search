@@ -3,10 +3,27 @@
         "de": {
             "Area code is used in the search for numbers which are transferred without an area code.": "Vorwahl wird bei der Suche benutzt für Nummern welche ohne Vorwahl übergeben werden.",
             "area code": "Vorwahl",
+            "Country code is used for numbers which are transferred without a country code.": "Ländervorwahl wird bei der Suche benutzt für Nummern welche ohne Länderkennung übergeben werden.",
+            "country code": "Ländervorwahl",
+            "Cache duration for found names": "Cache-Dauer für gefundene Namen",
+            "Cache duration for numbers without entry": "Cache-Dauer für Nummern ohne Eintrag",
+            " days": " Tage",
+            " hours": " Stunden",
+            "0 = do not cache": "0 = nicht cachen",
+            "Timeout": "Zeitüberschreitung",
+            " seconds": " Sekunden",
             "Number": "Nummer",
             "Search for number": "Suche nach Nummer",
+            "Show cache": "Cache anzeigen",
+            "Cached numbers": "Gespeicherte Nummern",
+            "Name": "Name",
+            "Valid until": "Gültig bis",
+            "(no entry found)": "(kein Eintrag gefunden)",
             "Clear cache": "Cache leeren",
-            "This module is free for non-commercial use,\r\nDonations in support of the author are accepted here:": "Dieses Modul ist für die nicht kommerzielle Nutzung kostenlos,\r\nSchenkungen als Unterstützung für den Autor werden hier akzeptiert:"
+            "Invalid phone number": "Ungültige Rufnummer",
+            "Unexpected answer from %1$s (HTTP %2$d)": "Unerwartete Antwort von %1$s (HTTP %2$d)",
+            "Answer from %1$s could not be evaluated": "Antwort von %1$s konnte nicht ausgewertet werden",
+            "Connection to %1$s failed: %2$s": "Verbindung zu %1$s fehlgeschlagen: %2$s"
         }
     }
 }

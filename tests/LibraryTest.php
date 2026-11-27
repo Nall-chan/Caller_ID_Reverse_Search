@@ -23,4 +23,12 @@ class LibraryTest extends TestCaseSymconValidation
     {
         $this->validateModule(__DIR__ . '/../RueckwaertssucheTelSearchCH');
     }
+    public function testValidateDasTelefonbuch(): void
+    {
+        $this->validateModule(__DIR__ . '/../RueckwaertssucheDasTelefonbuch');
+    }
+    public function testValidateMulti(): void
+    {
+        $this->validateModule(__DIR__ . '/../RueckwaertssucheMulti');
+    }
 }

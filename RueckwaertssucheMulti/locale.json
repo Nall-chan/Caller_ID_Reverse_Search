@@ -1,0 +1,20 @@
+{
+    "translations": {
+        "de": {
+            "Area code is used in the search for numbers which are transferred without an area code.": "Vorwahl wird bei der Suche benutzt für Nummern welche ohne Vorwahl übergeben werden.",
+            "area code": "Vorwahl",
+            "Country code is used for numbers which are transferred without a country code.": "Ländervorwahl wird bei der Suche benutzt für Nummern welche ohne Länderkennung übergeben werden.",
+            "The number is passed to all instances with country code.": "Die Nummer wird mit Länderkennung an alle Instanzen übergeben.",
+            "country code": "Ländervorwahl",
+            "The instances are queried in this order until one finds a name.": "Die Instanzen werden in dieser Reihenfolge abgefragt, bis eine einen Namen findet.",
+            "Cache and timeout are settings of each instance.": "Cache und Zeitüberschreitung stellt jede Instanz selbst ein.",
+            "Invalid phone number": "Ungültige Rufnummer",
+            "Reverse search instances": "Rückwärtssuche-Instanzen",
+            "Instance": "Instanz",
+            "Number": "Nummer",
+            "Search for number": "Suche nach Nummer",
+            "No reverse search instance configured": "Keine Rückwärtssuche-Instanz eingetragen",
+            "None of the reverse search instances could be queried": "Keine der Rückwärtssuche-Instanzen konnte abgefragt werden"
+        }
+    }
+}

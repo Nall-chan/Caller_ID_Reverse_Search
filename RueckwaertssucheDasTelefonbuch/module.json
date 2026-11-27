@@ -1,0 +1,15 @@
+{
+    "id": "{BEA8AB97-121B-62DE-04C0-1D871D85D9F2}",
+    "name": "RueckwaertssucheDasTelefonbuch",
+    "type": 0,
+    "vendor": "Das Telefonbuch",
+    "aliases": [
+        "Rückwärtssuche Das Telefonbuch",
+        "Inverssuche Das Telefonbuch"
+    ],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "CIRS",
+    "url": "https://github.com/Nall-chan/Caller_ID_Reverse_Search/blob/master/RueckwaertssucheDasTelefonbuch/README.md"
+}

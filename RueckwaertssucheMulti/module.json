@@ -1,0 +1,15 @@
+{
+    "id": "{E38B8EF3-5C04-24D7-0D8A-D6744F8E3D51}",
+    "name": "RueckwaertssucheMulti",
+    "type": 0,
+    "vendor": "Rückwärtssuche",
+    "aliases": [
+        "Rückwärtssuche mehrere Anbieter",
+        "Inverssuche mehrere Anbieter"
+    ],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "CIRS",
+    "url": "https://github.com/Nall-chan/Caller_ID_Reverse_Search/blob/master/RueckwaertssucheMulti/README.md"
+}
